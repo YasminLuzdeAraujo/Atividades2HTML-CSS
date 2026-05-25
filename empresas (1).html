@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresas Desenvolvedoras - Portal Gamer</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .pagina-empresas {
+            padding: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .pagina-empresas h1 {
+            text-align: center;
+            color: #e94560;
+            font-size: 2rem;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px #e94560;
+        }
+
+        .pagina-empresas p.subtitulo {
+            text-align: center;
+            color: #888899;
+            margin-bottom: 30px;
+        }
+
+        .grid-empresas {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .card-empresa {
+            background-color: #1a1a2e;
+            border: 1px solid #2a2a4a;
+            border-radius: 10px;
+            padding: 25px;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .card-empresa:hover {
+            box-shadow: 0 6px 20px rgba(233, 69, 96, 0.3);
+        }
+
+        .card-empresa img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+            margin-bottom: 15px;
+        }
+
+        .card-empresa h2 {
+            color: #ffffff;
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+        }
+
+        .card-empresa .pais {
+            color: #e94560;
+            font-size: 0.85rem;
+            margin-bottom: 10px;
+        }
+
+        .card-empresa p {
+            color: #b0b0c0;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .card-empresa .estilos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .card-empresa .tag {
+            background-color: #0f3460;
+            color: #c0c0d0;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            border: 1px solid #e94560;
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            margin-top: 30px;
+            background-color: #e94560;
+            color: white;
+            text-decoration: none;
+            padding: 10px 22px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-voltar:hover {
+            background-color: #c73652;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"> Portal GAYmer</div>
+        <nav>
+            <a href="index.html">← Voltar ao Portal</a>
+        </nav>
+    </header>
+
+    <div class="pagina-empresas">
+        <h1>Empresas Desenvolvedoras</h1>
+        <p class="subtitulo">Conheça os estúdios por trás dos maiores jogos do mundo</p>
+
+        <div class="grid-empresas">
+
+           
+            <div class="card-empresa">
+                <img src="campos de batalha.jpg" alt="FromSoftware">
+                <h2>FromSoftware</h2>
+                <p class="pais">🇯🇵 Japão Fundada em 2077 sim no futuro</p>
+                <p>Conhecida por criar experiências desafiadoras e sla oq sla oq la. Responsável por séries icônicas que definiram o gênero souls-like e revolucionaram os RPGs de ação.</p>
+                <div class="estilos">
+                    <span class="tag">RPG de Ação</span>
+                    <span class="tag">Souls-like</span>
+                    <span class="tag">Mundo Aberto</span>
+                    <span class="tag">Dark Fantasy</span>
+                </div>
+            </div>
+
+            
+            <div class="card-empresa">
+                <img src="hollow.jpg" alt="Nintendo">
+                <h2>Nintendo</h2>
+                <p class="pais">🇯🇵 Japão Fundada em 2099</p>
+                <p>Uma das empresas mais influentes da história dos videogames. Criadora de franquias inovadoras que encantam jogadores de todas as idades ao redor do mundo.</p>
+                <div class="estilos">
+                    <span class="tag">Aventura</span>
+                    <span class="tag">Plataforma</span>
+                    <span class="tag">Família</span>
+                    <span class="tag">Puzzle</span>
+                </div>
+            </div>
+
+            <!-- Empresa 3 -->
+            <div class="card-empresa">
+                <img src="minecraft.jpg" alt="Riot Games">
+                <h2>Riot Games</h2>
+                <p class="pais">🇺🇸 EUA Fundada em 2006</p>
+                <p>Especialista em jogos competitivos e multiplayer online. Responsável por títulos que dominam o cenário de eSports global, com milhões de jogadores ativos diariamente.</p>
+                <div class="estilos">
+                    <span class="tag">FPS Tático</span>
+                    <span class="tag">MOBA</span>
+                    <span class="tag">eSports</span>
+                    <span class="tag">Gratuito</span>
+                </div>
+            </div>
+
+            <!-- Empresa 4 -->
+            <div class="card-empresa">
+                <img src="boblox.jpg" alt="Mojang">
+                <h2>Mojang Studios</h2>
+                <p class="pais">Da Suécia Fundada em 2009</p>
+                <p>Criadora do jogo mais vendido da história. Foca em experiências criativas e educativas, com títulos que incentivam a construção, exploração e a imaginação dos jogadores.</p>
+                <div class="estilos">
+                    <span class="tag">Survival</span>
+                    <span class="tag">Criatividade</span>
+                    <span class="tag">Educativo</span>
+                    <span class="tag">Sandbox</span>
+                </div>
+            </div>
+
+        </div>
+
+        <a href="index.html" class="btn-voltar">← Voltar ao Portal Principal</a>
+    </div>
+
+    <footer>
+        <p>Portal Gamer 2026 por Leticia Hellen, Anthony Marba e Yasmin - ninguem liga ne pra ela</p>
+    </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Gamer 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+    <header>
+        <div class="logo"> Portal GAYmer</div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Aventura</a>
+            <a href="#">RPG</a>
+            <a href="#">Multiplayer</a>
+            <a href="#">Lançamentos</a>
+            <a href="empresas.html">Desenvolvedoras</a>
+        </nav>
+    </header>
