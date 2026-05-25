@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Gamer 2026</title>
+  <link rel="stylesheet" href="teste/teste2.css" />
+</head>
+<body>
+  <header>
+    <nav class="menu-principal">
+      <a href="#" class="menu-item">Início</a>
+      <a href="#" class="menu-item">Aventura</a>
+      <a href="#" class="menu-item">RPG</a>
+      <a href="#" class="menu-item">Multiplayer</a>
+      <a href="#" class="menu-item">Lançamentos</a>
+    </nav>
+  </header>
+
+  <h1 class="banner-titulo">Os Jogos Mais Jogados da Semana</h1>
+
+  <main>
+    <section class="catalogo-jogos" aria-label="Catálogo de jogos">
+      <div class="card-jogo">
+        <div class="card-top">
+          <div class="card-imagem-wrapper">
+            <span class="etiqueta-top">TOP 1</span>
+            <img src="./imagens/game1.jpg" alt="Jogo 1" />
+          </div>
+          <div class="card-body">
+            <h2 class="card-nome">Skyward Legends</h2>
+            <p class="card-descricao">Explore ilhas flutuantes e derrote chefes em combates rápidos. Construa sua rota de voo e descubra segredos antigos.</p>
+            <p class="card-genero"><strong>Gênero:</strong> Aventura / Ação</p>
+            <h3>Recursos do Jogo</h3>
+            <ul>
+              <li>Missões dinâmicas</li>
+              <li>Armas personalizáveis</li>
+              <li>Modo cooperativo</li>
+              <li>Eventos semanais</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn-jogar">Jogar Agora</button>
+        </div>
+      </div>
+
+      <div class="card-jogo">
+        <div class="card-top">
+          <div class="card-imagem-wrapper">
+            <img src="./imagens/game2.jpg" alt="Jogo 2" />
+          </div>
+          <div class="card-body">
+            <h2 class="card-nome">Necromancer RPG</h2>
+            <p class="card-descricao">Construa um necromante temível, avance por masmorras e negocie alianças sombrias para dominar o reino.</p>
+            <p class="card-genero"><strong>Gênero:</strong> RPG / Estratégia</p>
+            <h3>Recursos do Jogo</h3>
+            <ul>
+              <li>Builds inteligentes</li>
+              <li>Loot progressivo</li>
+              <li>Diálogos e facções</li>
+              <li>Chefe épico semanal</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn-jogar">Jogar Agora</button>
+        </div>
+      </div>
+
+      <div class="card-jogo">
+        <div class="card-top">
+          <div class="card-imagem-wrapper">
+            <span class="etiqueta-novo">NOVO</span>
+            <img src="./imagens/game3.jpg" alt="Jogo 3" />
+          </div>
+          <div class="card-body">
+            <h2 class="card-nome">Arena de Bots</h2>
+            <p class="card-descricao">Partidas rápidas contra bots inteligentes com modos variados e ranking por temporada.</p>
+            <p class="card-genero"><strong>Gênero:</strong> Multiplayer / FPS</p>
+            <h3>Recursos do Jogo</h3>
+            <ul>
+              <li>Modos de jogo variados</li>
+              <li>Ranking por temporada</li>
+              <li>Skins e emblemas</li>
+              <li>Treino de mira</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn-jogar">Jogar Agora</button>
+        </div>
+      </div>
+
+      <div class="card-jogo">
+        <div class="card-top">
+          <div class="card-imagem-wrapper">
+            <img src="./imagens/game4.jpg" alt="Jogo 4" />
+          </div>
+          <div class="card-body">
+            <h2 class="card-nome">Construção &amp; Caos</h2>
+            <p class="card-descricao">Monte bases, planeje rotas e sobreviva a ondas de inimigos com sistemas de crafting.</p>
+            <p class="card-genero"><strong>Gênero:</strong> Lançamentos / Sobrevivência</p>
+            <h3>Recursos do Jogo</h3>
+            <ul>
+              <li>Crafting de itens</li>
+              <li>Defesas e upgrades</li>
+              <li>Modo sobrevivência</li>
+              <li>Construção modular</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card-footer">
+          <button type="button" class="btn-jogar">Jogar Agora</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="painel-usuario" aria-label="Painel do usuário">
+      <form class="formulario">
+        <h2 class="form-titulo">Monte sua Biblioteca Gamer</h2>
+
+        <label>
+          Nome do usuário
+          <input type="text" name="nome" placeholder="Seu nome" />
+        </label>
+
+        <label>
+          E-mail
+          <input type="email" name="email" placeholder="voce@exemplo.com" />
+        </label>
+
+        <label>
+          Plataforma favorita
+          <select name="plataforma">
+            <option value="pc">PC</option>
+            <option value="ps5">PS5</option>
+            <option value="xbox">Xbox</option>
+            <option value="switch">Nintendo Switch</option>
+          </select>
+        </label>
+
+        <label>
+          Gênero favorito
+          <select name="genero">
+            <option value="aventura">Aventura</option>
+            <option value="rpg">RPG</option>
+            <option value="multiplayer">Multiplayer</option>
+            <option value="lancamentos">Lançamentos</option>
+          </select>
+        </label>
+
+        <button type="button" class="btn-submit">Salvar Biblioteca</button>
+      </form>
+
+      <section class="ranking" aria-label="Ranking de jogos">
+        <h2 class="ranking-titulo">Ranking dos Jogos Mais Bem Avaliados</h2>
+
+        <table class="tabela">
+          <thead>
+            <tr>
+              <th>Jogo</th>
+              <th>Nota média</th>
+              <th>Quantidade de jogadores</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Skyward Legends</td>
+              <td>9,6</td>
+              <td>120.340</td>
+            </tr>
+            <tr>
+              <td>Necromancer RPG</td>
+              <td>9,2</td>
+              <td>98.210</td>
+            </tr>
+            <tr>
+              <td>Arena de Bots</td>
+              <td>8,9</td>
+              <td>153.880</td>
+            </tr>
+            <tr>
+              <td>Construção &amp; Caos</td>
+              <td>8,7</td>
+              <td>76.405</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="criatividade" aria-label="Recurso gamer adicional">
+        <h2 class="criatividade-titulo">Mini-Jogo: Radar de Ataque (HTML + CSS)</h2>
+        <p class="criatividade-texto">Passe o mouse para ativar a varredura e “encontre” pontos destacados no radar.</p>
+        <div class="radar">
+          <div class="radar-scan"></div>
+          <div class="radar-blip blip1" title="Blip 1"></div>
+          <div class="radar-blip blip2" title="Blip 2"></div>
+          <div class="radar-blip blip3" title="Blip 3"></div>
+          <div class="radar-blip blip4" title="Blip 4"></div>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <footer>
+    Portal Gamer 2026 – Desenvolvido por: Yasmin Luz, Leticia Hellen e Anthony 
+  </footer>
+</body>
+</html>
+
